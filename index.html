@@ -2,147 +2,298 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Munkh-Erdene</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Munkh-Erdene — Full-stack Developer</title>
+  <meta name="description" content="Munkh-Erdene is a full-stack developer from Ulaanbaatar, Mongolia, building web apps with React, Node.js and PostgreSQL." />
+  <meta name="theme-color" content="#0a0a0b" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Munkh-Erdene — Full-stack Developer" />
+  <meta property="og:description" content="Full-stack developer from Ulaanbaatar. React, Node.js, PostgreSQL." />
+  <meta property="og:url" content="https://munkherdenex.github.io/portfolio/" />
+  <meta property="og:image" content="https://munkherdenex.github.io/portfolio/img/web/me.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='34' fill='%23c4f25a'%3Em.%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="index.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap" rel="stylesheet"/>
 </head>
 <body>
-  <header>
-    <h1>Munkh-Erdene</h1>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ───────── nav ───────── -->
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a href="#top" class="logo" aria-label="Back to top">munkh<span>.</span></a>
+      <div class="nav-links">
+        <a href="#work" data-i18n="nav.work">work</a>
+        <a href="#about" data-i18n="nav.about">about</a>
+        <a href="#play" data-i18n="nav.play">play</a>
+        <a href="#contact" data-i18n="nav.contact">contact</a>
+      </div>
+      <button id="lang-toggle" class="lang" type="button" aria-label="Switch language">
+        <span data-lang="en">EN</span><span class="sep">/</span><span data-lang="mn">MN</span>
+      </button>
+    </nav>
   </header>
 
-  <nav>
-    <a href="#about">About Me</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <main id="main">
+    <!-- ───────── hero ───────── -->
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="status load" style="--d:0">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-i18n="hero.location">ulaanbaatar, mn</span>
+          <span class="muted">·</span>
+          <span id="ub-time" class="muted">--:--</span>
+        </p>
 
-  <div class="section-wrapper">
-    <section id="about">
-      <h2>About Me</h2>
-      <h3>HI THERE!</h3>
-      <h3>I'm Munkh-Erdene</h3>
-      <p id="about-en-text">
-        Passionate and detail-oriented student working towards obtaining a Certificate in Computer Science from MUST - Mongolian University of Science and Technology. I'm someone who finds joy in the simple pleasures of life, whether it's immersing myself in the pages of a captivating book or exploring the great outdoors.
-      </p>
-      <p id="about-mn-text" style="display:none;">
-        Сайн уу, би Мөнх-Эрдэнэ. Би Монголын Шинжлэх Ухаан, Технологийн Их Сургуульд Компьютерийн Шинжлэх Ухааны гэрчилгээ авахад ажиллаж байгаа, нарийн нямбай оюутан. Би амьдралын энгийн жаргалд дуртай, магадгүй энэ нь сонирхолтой ном унших эсвэл байгалийн сайхныг судлахад оршино.
-      </p>
-      <h4>Skills & Tools:</h4>
-      <ul class="skills-list">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>React</li>
-        <li>PostgreSQL</li>
-        <li>Backend Development</li>
-      </ul>
+        <h1 class="hero-title">
+          <span class="line load muted" style="--d:1" data-i18n="hero.hey">hey, i'm</span>
+          <span class="line load" style="--d:2">munkh-erdene<span class="accent">.</span></span>
+        </h1>
+
+        <p class="typer load" style="--d:3" aria-live="off">
+          <span class="typer-prefix" data-i18n="hero.prefix">i build</span>
+          <span class="typer-word" id="typer-word">web apps</span><span class="caret" aria-hidden="true"></span>
+          <span class="typer-suffix" data-i18n="hero.suffix"></span>
+        </p>
+
+        <p class="hero-sub load" style="--d:4" data-i18n="hero.sub">
+          Full-stack developer &amp; CS grad from MUST. I like shipping things end-to-end, from the database schema to the last pixel.
+        </p>
+
+        <div class="hero-cta load" style="--d:5">
+          <a href="#work" class="btn btn-primary"><span data-i18n="hero.cta">see my work</span> <span aria-hidden="true">↓</span></a>
+          <a href="MunkhErdene_Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost"><span data-i18n="hero.resume">resume</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <a href="#work" class="scroll-hint" aria-hidden="true" tabindex="-1">
+        <span>scroll</span>
+        <span class="scroll-line"></span>
+      </a>
     </section>
-  </div>
 
-  <section id="gallery">
-    <h2>Gallery</h2>
-    <div class="gallery-grid">
-      <img src="img/photo1.JPG" alt="Photo 1" />
-      <img src="img/photo2.jpg" alt="Photo 2" />
-      <img src="img/photo3.jpg" alt="Photo 3" />
-      <img src="img/photo4.jpg" alt="Photo 4" />
-      <img src="img/photo5.JPG" alt="Photo 5" />
-      <img src="img/photo6.jpg" alt="Photo 6" />
-      <img src="img/photo7.jpg" alt="Photo 7" />
-      <img src="img/photo8.JPG" alt="Photo 8" />
-      <img src="img/IMG_2409.jpg" alt="A photo of Munkh-Erdene" />
-    </div>
-  </section>
+    <!-- ───────── work ───────── -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>01</span> <span data-i18n="work.eyebrow">work</span></p>
+          <h2 data-i18n="work.title">Things I've built</h2>
+          <p class="section-sub" data-i18n="work.sub">A few projects, from my diploma platform to small weekend experiments.</p>
+        </div>
 
-<section id="projects">
-  <button id="lang-toggle" onclick="toggleLanguage()">Монгол хэл рүү шилжих</button>
+        <div class="projects">
+          <!-- featured -->
+          <a class="card project featured reveal" href="https://www.agromongol.store/" target="_blank" rel="noopener">
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="idx">01</span>
+                <span class="badge" data-i18n="work.diploma">diploma project</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3 data-i18n="p1.title">Mongolian Agricultural Trade Platform</h3>
+              <p data-i18n="p1.desc">A web platform that simplifies agricultural trade in Mongolia by connecting farmers and buyers directly. Built with React, Node.js and PostgreSQL, deployed on Vercel and Render.</p>
+              <ul class="tags">
+                <li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Vercel</li><li>Render</li>
+              </ul>
+              <span class="domain">agromongol.store</span>
+            </div>
+            <div class="diagram" aria-hidden="true">
+              <div class="node"><span>client</span><b>React</b></div>
+              <div class="wire"></div>
+              <div class="node"><span>api</span><b>Node.js</b></div>
+              <div class="wire"></div>
+              <div class="node"><span>db</span><b>PostgreSQL</b></div>
+            </div>
+          </a>
 
-  <h2>My Projects</h2>
+          <a class="card project reveal" href="https://mongonsuu.vercel.app" target="_blank" rel="noopener">
+            <div class="project-meta">
+              <span class="idx">02</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 data-i18n="p2.title">Dairy Product Web</h3>
+            <p data-i18n="p2.desc">A landing page for a Mongolian dairy business, showcasing its products with a traditional Mongolian feel.</p>
+            <ul class="tags"><li>landing page</li><li>responsive</li><li>vercel</li></ul>
+            <span class="domain">mongonsuu.vercel.app</span>
+          </a>
 
-  <p id="projects-intro-en">Here are some of the projects I've worked on.</p>
-  <p id="projects-intro-mn" style="display:none;">Энд өөрийн хийсэн зарим төслүүдийг харуулав.</p>
+          <a class="card project reveal" href="https://munkherdenex.github.io/essay/" target="_blank" rel="noopener">
+            <div class="project-meta">
+              <span class="idx">03</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 data-i18n="p3.title">Essay v2</h3>
+            <p data-i18n="p3.desc">A lightweight site for reading essays in Mongolian. Search by topic, read, save time.</p>
+            <ul class="tags"><li>search</li><li>content</li><li>javascript</li></ul>
+            <span class="domain">munkherdenex.github.io/essay</span>
+          </a>
 
-  <div class="projects">
-    
-    
-    <div class="project-wrapper">
-      <div class="project-box project_2">
-        <h3>Date</h3>
-        <a href="https://munkherdenex.github.io/date.github.io/" target="_blank">Visit Project</a>
+          <a class="card project reveal" href="https://munkherdenex.github.io/date.github.io/" target="_blank" rel="noopener">
+            <div class="project-meta">
+              <span class="idx">04</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 data-i18n="p4.title">Date?</h3>
+            <p data-i18n="p4.desc">A playful, interactive page that asks one very important question. Try clicking “no”.</p>
+            <ul class="tags"><li>html</li><li>css</li><li>javascript</li></ul>
+            <span class="domain">munkherdenex.github.io/date</span>
+          </a>
+
+          <a class="card project reveal" href="https://munkherdenex.github.io/tic-tac-toe/" target="_blank" rel="noopener">
+            <div class="project-meta">
+              <span class="idx">05</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 data-i18n="p5.title">Tic Tac Toe</h3>
+            <p data-i18n="p5.desc">The classic game: win detection, turn logic and a clean responsive board.</p>
+            <ul class="tags"><li>game logic</li><li>javascript</li></ul>
+            <span class="domain">munkherdenex.github.io/tic-tac-toe</span>
+          </a>
+        </div>
       </div>
-      <p id="projects-en-text-1">A playful and interactive webpage built with HTML, CSS, and JavaScript</p>
-      <p id="projects-mn-text-1" style="display:none;">
-        HTML, CSS, JavaScript ашиглан бүтээсэн хөгжилтэй, интерактив вэб хуудас
-      </p>
-    </div>
+    </section>
 
-    <div class="project-wrapper">
-      <div class="project-box project_3">
-        <h3>Essay V.2</h3>
-        <a href="https://munkherdenex.github.io/essay/" target="_blank">Visit Project</a>
+    <!-- ───────── about ───────── -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>02</span> <span data-i18n="about.eyebrow">about</span></p>
+          <h2 data-i18n="about.title">A bit about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <figure class="portrait reveal">
+            <img src="img/web/me.jpg" alt="Munkh-Erdene sitting on a camping chair in an autumn forest" width="640" height="640" loading="lazy" />
+            <figcaption data-i18n="about.caption">me, waiting for the build to finish</figcaption>
+          </figure>
+
+          <div class="about-text">
+            <p class="reveal" data-i18n="about.p1">I'm a full-stack developer based in Ulaanbaatar. I studied Computer Science at the Mongolian University of Science and Technology (class of 2025), and I mostly work with React on the front, Node.js on the back and PostgreSQL underneath.</p>
+            <p class="reveal" data-i18n="about.p2">I've also spent two summers living and working in the US, so I'm fluent in English and comfortable working with people from anywhere. Off the clock: books, hiking and long walks in the forest.</p>
+
+            <div class="reveal">
+              <h3 class="mini-title" data-i18n="about.stack">stack</h3>
+              <ul class="chips">
+                <li>React</li><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li>
+                <li>REST APIs</li><li>HTML</li><li>CSS</li><li>Git</li><li>Vercel</li><li>Render</li>
+              </ul>
+            </div>
+
+            <div class="reveal">
+              <h3 class="mini-title" data-i18n="about.timeline">timeline</h3>
+              <ol class="timeline">
+                <li>
+                  <span class="year">2025</span>
+                  <div>
+                    <strong data-i18n="t1.title">Graduated, Computer Science</strong>
+                    <span data-i18n="t1.desc">Mongolian University of Science and Technology</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="year">2024</span>
+                  <div>
+                    <strong data-i18n="t2.title">Software Engineering Intern · Ultimate Solutions</strong>
+                    <span data-i18n="t2.desc">Built an accounts receivable balance report component in React.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="year">2021</span>
+                  <div>
+                    <strong data-i18n="t3.title">Responsive Web Design · freeCodeCamp</strong>
+                    <span data-i18n="t3.desc">Where it all started.</span>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
       </div>
-      <p id="projects-en-text-2">essay.gereesee is a simple and lightweight site where you can read various essays in Mongolian. It allows you to search for essays, read them on various topics, and save time.</p>
-      <p id="projects-mn-text-2" style="display:none;">
-        essay.gereesee нь Монгол хэл дээрх олон төрлийн эссэ унших боломжтой энгийн вэбсайт юм.
-      </p>
-    </div>
+    </section>
 
-    <div class="project-wrapper">
-      <div class="project-box project_4">
-        <h3>Dairy Product Web</h3>
-        <a href="https://mongonsuu.vercel.app" target="_blank">Visit Project</a>
+    <!-- ───────── play ───────── -->
+    <section class="section" id="play">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>03</span> <span data-i18n="play.eyebrow">play</span></p>
+          <h2 data-i18n="play.title">Squash the bugs</h2>
+          <p class="section-sub" data-i18n="play.sub">Every developer's daily routine, now as a game. You've got 15 seconds.</p>
+        </div>
+
+        <div class="game card reveal">
+          <div class="hud">
+            <div><span class="hud-label" data-i18n="play.score">squashed</span><span id="g-score" class="hud-val">0</span></div>
+            <div><span class="hud-label" data-i18n="play.time">time</span><span id="g-time" class="hud-val">15.0</span></div>
+            <div><span class="hud-label" data-i18n="play.best">best</span><span id="g-best" class="hud-val">0</span></div>
+          </div>
+          <div class="arena" id="arena">
+            <div class="overlay" id="g-overlay">
+              <p class="result" id="g-result" aria-live="polite"></p>
+              <button type="button" class="btn btn-primary" id="g-start" data-i18n="play.start">start debugging</button>
+            </div>
+          </div>
+        </div>
       </div>
-      <p id="projects-en-text-3">A simple landing page for a dairy business, showcasing products and emphasizing a traditional Mongolian theme.</p>
-      <p id="projects-mn-text-3" style="display:none;">
-        Сүүний үйлдвэр танилцуулсан энгийн landing хуудас.
-      </p>
-    </div>
+    </section>
 
-    <div class="project-wrapper">
-      <div class="project-box project_5">
-        <h3>TicTac Toe</h3>
-        <a href="https://munkherdenex.github.io/tic-tac-toe/" target="_blank">Visit Project</a>
+    <!-- ───────── off the clock ───────── -->
+    <section class="section section-tight" id="life" aria-labelledby="life-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>04</span> <span data-i18n="life.eyebrow">off the clock</span></p>
+          <h2 id="life-title" data-i18n="life.title">Touching grass, occasionally</h2>
+        </div>
       </div>
-      <p id="projects-en-text-4">Classic Tic Tac Toe game with basic logic and a clean, responsive interface using HTML/CSS/JS.</p>
-      <p id="projects-mn-text-4" style="display:none;">
-        Классик Tic Tac Toe тоглоом, үндсэн логик болон HTML/CSS/JS ашиглан хялбар, хариу үйлдэлтэй, сайжруулсан интерфэйс бүхий.
-      </p>
-    </div>
-
-    <div class="project-wrapper">
-      <div class="project-box project_diploma">
-        <h3>Mongolian Agricultural Trade Platform</h3>
-        <a href="https://www.agromongol.store/" target="_blank">Visit Project</a>
+      <div class="marquee reveal">
+        <div class="marquee-track" id="marquee-track">
+          <img src="img/web/photo1.jpg" alt="Munkh-Erdene in a birch forest" width="900" height="598" loading="lazy" />
+          <img src="img/web/photo2.jpg" alt="Munkh-Erdene on a street in the US" width="675" height="900" loading="lazy" />
+          <img src="img/web/photo3.jpg" alt="Photo of Munkh-Erdene" width="900" height="675" loading="lazy" />
+          <img src="img/web/photo4.jpg" alt="Photo of Munkh-Erdene" width="900" height="675" loading="lazy" />
+          <img src="img/web/photo5.jpg" alt="Munkh-Erdene at a restaurant" width="900" height="675" loading="lazy" />
+          <img src="img/web/photo6.jpg" alt="Photo of Munkh-Erdene" width="675" height="900" loading="lazy" />
+          <img src="img/web/photo7.jpg" alt="Photo of Munkh-Erdene" width="900" height="598" loading="lazy" />
+          <img src="img/web/photo8.jpg" alt="Photo of Munkh-Erdene" width="900" height="598" loading="lazy" />
+        </div>
       </div>
-      <p id="projects-en-text-5">A modern web platform that simplifies agricultural trade in Mongolia by connecting farmers and buyers directly. Built with React, Node.js, PostgreSQL, and deployed on Vercel and Render.</p>
-      <p id="projects-mn-text-5" style="display:none;">
-        Монголд хөдөө аж ахуйн худалдааг хөнгөвчлөх зорилготой, фермерүүд болон худалдан авагчдыг шууд холбосон орчин үеийн вэб платформ. React, Node.js, PostgreSQL ашиглан бүтээгдэж, Vercel болон Render дээр байршуулсан.
-      </p>
+    </section>
+
+    <!-- ───────── contact ───────── -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <p class="eyebrow reveal"><span>05</span> <span data-i18n="contact.eyebrow">contact</span></p>
+        <h2 class="contact-title reveal" data-i18n="contact.title">Let's build something.</h2>
+        <p class="section-sub reveal" data-i18n="contact.sub">Got a project, a role, or just want to say hi? My inbox is open.</p>
+
+        <div class="contact-actions reveal">
+          <button type="button" class="email-btn" id="copy-email" data-email="munkherdenex@gmail.com">
+            <span class="email-text">munkherdenex@gmail.com</span>
+            <span class="email-hint" id="copy-hint" data-i18n="contact.copy">click to copy</span>
+          </button>
+          <a href="MunkhErdene_Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost"><span data-i18n="contact.resume">view resume</span> <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <ul class="socials reveal">
+          <li><a href="https://github.com/munkherdenex" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/munkh-erdene-batsaikhan-27256220a/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.instagram.com/james_46663/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.facebook.com/kazu.mika.1" target="_blank" rel="noopener">Facebook <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Munkh-Erdene</p>
+      <p class="muted" data-i18n="footer.built">Hand-built with HTML, CSS &amp; vanilla JS. No templates.</p>
+      <a href="#top" class="muted" data-i18n="footer.top">back to top ↑</a>
     </div>
-
-  </div>
-</section>
-
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>You can reach me via email at munkherdenex@gmail.com</p>
-    <p>
-      <a href="https://munkherdenex.github.io/portfolio/MunkhErdene_Resume.pdf" target="_blank" class="resume-button">View My Resume (PDF)</a>
-    </p>
-    <div class="social-buttons">
-      <p>I'm also available on</p>
-      <a href="https://www.facebook.com/kazu.mika.1" target="_blank" class="facebook-button">Facebook</a>
-      <a href="https://www.instagram.com/james_46663/" target="_blank" class="instagram-button">Instagram</a>
-      <a href="https://github.com/munkherdenex" target="_blank" class="github-button">GitHub</a>
-      <a href="https://www.linkedin.com/in/munkh-erdene-batsaikhan-27256220a/" target="_blank" class="linkedin-button">LinkedIn</a>
-    </div>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 My Portfolio</p>
   </footer>
 
   <script src="script.js"></script>

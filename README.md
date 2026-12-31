@@ -15,16 +15,16 @@ I created this portfolio to present my professional background and highlight the
 The goal is to share my growth in the tech field and connect with potential employers, collaborators, and the wider community.
 
 ## Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Web Design principles
+- HTML5, CSS3, vanilla JavaScript (no frameworks, no build step)
+- Geist / Geist Mono fonts
 
 ## Features
-- Mobile-friendly and fully responsive
-- Clean, modern design
-- Project showcase section
-- Contact information
+- Dark, minimal design that works on phones and desktops
+- English / Mongolian language switch (remembers your choice)
+- Project showcase with a featured diploma project
+- "Squash the bugs": a 15-second mini game with a saved high score
+- Photo marquee, scroll reveal animations, live Ulaanbaatar clock
+- Respects `prefers-reduced-motion`
 
 ## Future Improvements
 - Adding more projects as I complete new work
