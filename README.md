@@ -1,11 +1,11 @@
 # Personal Portfolio Website
 
-[![Live Demo](https://img.shields.io/badge/Live%20Site-Visit-blue)](https://munkherdenex.github.io/portfolio/)
+[![Live Demo](https://img.shields.io/badge/Live%20Site-Visit-blue)](https://munkhuu.vercel.app/)
 
 Welcome to my personal portfolio website!  
 This site showcases my projects, skills as a Computer Science graduate passionate about technology, web development, and continuous learning.
 
-> **Live Website:** [munkherdenex.github.io/portfolio](https://munkherdenex.github.io/portfolio/)
+> **Live Website:** [munkhuu.vercel.app](https://munkhuu.vercel.app/)
 
 ---
 
